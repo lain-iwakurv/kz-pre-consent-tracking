@@ -1,0 +1,130 @@
+{
+ "runs": {
+  "1": {
+   "attempted": 260,
+   "outcomes": {
+    "OK": 190,
+    "FAIL bot-block": 7,
+    "FAIL http-404": 2,
+    "FAIL Error": 17,
+    "FAIL TimeoutError": 22,
+    "FAIL http-503": 2,
+    "FAIL http-500": 1,
+    "DUP marwin.kz": 1,
+    "FAIL incomplete-load": 2,
+    "FAIL http-498": 1,
+    "DUP telecom.kz": 2,
+    "EXCL gambling": 4,
+    "DUP goszakup.gov.kz": 1,
+    "FAIL http-403": 1,
+    "EXCL parked": 3,
+    "FAIL http-508": 1,
+    "DUP homecredit.kz": 1,
+    "DUP egov.kz": 1,
+    "EXCL redirect-non-kz": 1
+   },
+   "n": 190,
+   "any_third": [
+    179,
+    [
+     89.9,
+     96.7
+    ]
+   ],
+   "broad": [
+    158,
+    [
+     77.2,
+     87.8
+    ]
+   ],
+   "cons": [
+    156,
+    [
+     76.0,
+     86.9
+    ]
+   ],
+   "p_H1": 3.560342728844708e-20
+  },
+  "2": {
+   "attempted": 260,
+   "outcomes": {
+    "OK": 190,
+    "FAIL bot-block": 7,
+    "FAIL http-404": 2,
+    "FAIL Error": 20,
+    "FAIL TimeoutError": 19,
+    "FAIL http-503": 2,
+    "FAIL http-500": 1,
+    "DUP marwin.kz": 1,
+    "FAIL incomplete-load": 2,
+    "FAIL http-498": 1,
+    "DUP telecom.kz": 2,
+    "EXCL gambling": 4,
+    "DUP goszakup.gov.kz": 1,
+    "FAIL http-403": 1,
+    "EXCL parked": 3,
+    "FAIL http-508": 1,
+    "DUP homecredit.kz": 1,
+    "DUP egov.kz": 1,
+    "EXCL redirect-non-kz": 1
+   },
+   "n": 190,
+   "any_third": [
+    178,
+    [
+     89.3,
+     96.4
+    ]
+   ],
+   "broad": [
+    156,
+    [
+     76.0,
+     86.9
+    ]
+   ],
+   "cons": [
+    154,
+    [
+     74.9,
+     86.0
+    ]
+   ],
+   "p_H1": 6.969530040047797e-19
+  }
+ },
+ "agreement": {
+  "n_both": 190,
+  "table": [
+   [
+    154,
+    2
+   ],
+   [
+    0,
+    34
+   ]
+  ],
+  "percent": 98.9,
+  "kappa": 0.965,
+  "jaccard_domains_median": 1.0
+ },
+ "union_both": [
+  156,
+  190,
+  [
+   76.0,
+   86.9
+  ]
+ ],
+ "intersection_both": [
+  154,
+  190,
+  [
+   74.9,
+   86.0
+  ]
+ ]
+}

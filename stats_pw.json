@@ -1,0 +1,616 @@
+{
+ "n": 190,
+ "k_cons": 156,
+ "p_cons": 82.1,
+ "ci_cons": [
+  76.0,
+  86.9
+ ],
+ "broad": [
+  158,
+  83.2,
+  [
+   77.2,
+   87.8
+  ]
+ ],
+ "anythird": [
+  179,
+  94.2,
+  [
+   89.9,
+   96.7
+  ]
+ ],
+ "binom_p": 3.560342728844708e-20,
+ "no_third": 11,
+ "nres": [
+  102.5,
+  68.25,
+  170.75
+ ],
+ "ncons": [
+  4.0,
+  2.0,
+  5.0,
+  21,
+  3.95
+ ],
+ "ncons_pos_median": 4.0,
+ "distinct_third": 338,
+ "distinct_in_tr": 230,
+ "nontr_top": [
+  [
+   "google.kz",
+   93
+  ],
+  [
+   "googleapis.com",
+   66
+  ],
+  [
+   "zero.kz",
+   19
+  ],
+  [
+   "pscloud.io",
+   4
+  ],
+  [
+   "arcspire.io",
+   4
+  ]
+ ],
+ "top_domains": [
+  [
+   "googletagmanager.com",
+   135,
+   71.1,
+   [
+    64.2,
+    77.0
+   ],
+   "Google LLC"
+  ],
+  [
+   "yandex.ru",
+   134,
+   70.5,
+   [
+    63.7,
+    76.6
+   ],
+   "Yandex LLC"
+  ],
+  [
+   "doubleclick.net",
+   120,
+   63.2,
+   [
+    56.1,
+    69.7
+   ],
+   "Google LLC"
+  ],
+  [
+   "google-analytics.com",
+   63,
+   33.2,
+   [
+    26.9,
+    40.1
+   ],
+   "Google LLC"
+  ],
+  [
+   "facebook.net",
+   55,
+   28.9,
+   [
+    23.0,
+    35.8
+   ],
+   "Facebook, Inc."
+  ],
+  [
+   "mail.ru",
+   29,
+   15.3,
+   [
+    10.8,
+    21.1
+   ],
+   "VK Company Ltd."
+  ],
+  [
+   "googlesyndication.com",
+   27,
+   14.2,
+   [
+    10.0,
+    19.9
+   ],
+   "Google LLC"
+  ],
+  [
+   "yadro.ru",
+   24,
+   12.6,
+   [
+    8.6,
+    18.1
+   ],
+   "OOO \"ECO PC - Complex Solutions\""
+  ],
+  [
+   "facebook.com",
+   11,
+   5.8,
+   [
+    3.3,
+    10.1
+   ],
+   "Facebook, Inc."
+  ],
+  [
+   "rambler.ru",
+   9,
+   4.7,
+   [
+    2.5,
+    8.8
+   ],
+   "Rambler Internet Holding, LLC"
+  ],
+  [
+   "tns-counter.ru",
+   9,
+   4.7,
+   [
+    2.5,
+    8.8
+   ],
+   "JSC ADFACT"
+  ],
+  [
+   "vk.com",
+   9,
+   4.7,
+   [
+    2.5,
+    8.8
+   ],
+   "VK Company Ltd."
+  ]
+ ],
+ "owners": [
+  [
+   "Google LLC",
+   144,
+   75.8,
+   [
+    69.2,
+    81.3
+   ]
+  ],
+  [
+   "Yandex LLC",
+   134,
+   70.5,
+   [
+    63.7,
+    76.6
+   ]
+  ],
+  [
+   "Facebook, Inc.",
+   58,
+   30.5,
+   [
+    24.4,
+    37.4
+   ]
+  ],
+  [
+   "VK Company Ltd.",
+   31,
+   16.3,
+   [
+    11.7,
+    22.2
+   ]
+  ],
+  [
+   "OOO \"ECO PC - Complex Solutions\"",
+   24,
+   12.6,
+   [
+    8.6,
+    18.1
+   ]
+  ],
+  [
+   "Microsoft Corporation",
+   14,
+   7.4,
+   [
+    4.4,
+    12.0
+   ]
+  ],
+  [
+   "JSC ADFACT",
+   9,
+   4.7,
+   [
+    2.5,
+    8.8
+   ]
+  ],
+  [
+   "Rambler Internet Holding, LLC",
+   9,
+   4.7,
+   [
+    2.5,
+    8.8
+   ]
+  ],
+  [
+   "Amplitude",
+   9,
+   4.7,
+   [
+    2.5,
+    8.8
+   ]
+  ],
+  [
+   "LLC \"Internest-holding\"",
+   8,
+   4.2,
+   [
+    2.1,
+    8.1
+   ]
+  ]
+ ],
+ "eco": {
+  "both": 126,
+  "western": 20,
+  "russia": 10,
+  "other": 0
+ },
+ "google_or_yandex": [
+  152,
+  156
+ ],
+ "unclassified_owners": [
+  "Adform A/S",
+  "Aidata",
+  "Appier Group, Inc.",
+  "Contentful GmbH",
+  "FreeBit Co, Ltd.",
+  "GetIntent",
+  "Hybrid Adtech, Inc.",
+  "IO Technologies Inc.",
+  "IPONWEB GmbH",
+  "Improve Digital BV",
+  "Index Exchange, Inc.",
+  "Magnite, Inc.",
+  "Mixpanel, Inc.",
+  "OneSignal",
+  "Online Media Solutions Ltd. dba Brightcom",
+  "OpenX Technologies Inc",
+  "RuTarget LLC",
+  "SAP SE",
+  "Sharethrough, Inc.",
+  "Smartadserver S.A.S",
+  "So-net Media Networks Corporation.",
+  "Teads ( Luxenbourg ) SA",
+  "The Trade Desk Inc",
+  "Wingify",
+  "Yahoo Inc."
+ ],
+ "banner": [
+  19,
+  10.0,
+  [
+   6.5,
+   15.1
+  ]
+ ],
+ "banner_pos": [
+  17,
+  19,
+  [
+   68.6,
+   97.1
+  ]
+ ],
+ "banner_sites": [
+  [
+   "olx.kz",
+   10
+  ],
+  [
+   "nag.kz",
+   3
+  ],
+  [
+   "bcc.kz",
+   5
+  ],
+  [
+   "azh.kz",
+   4
+  ],
+  [
+   "ulysmedia.kz",
+   4
+  ],
+  [
+   "ttc.kz",
+   3
+  ],
+  [
+   "della.kz",
+   2
+  ],
+  [
+   "kmf.kz",
+   0
+  ],
+  [
+   "megahost.kz",
+   4
+  ],
+  [
+   "homecredit.kz",
+   5
+  ],
+  [
+   "propartner.kz",
+   3
+  ],
+  [
+   "joinup.kz",
+   4
+  ],
+  [
+   "erg.kz",
+   3
+  ],
+  [
+   "kzmc.kz",
+   3
+  ],
+  [
+   "orda.kz",
+   5
+  ],
+  [
+   "oblako.kz",
+   7
+  ],
+  [
+   "ets-tender.kz",
+   2
+  ],
+  [
+   "alatrade.kz",
+   0
+  ],
+  [
+   "kazakhmys.kz",
+   3
+  ]
+ ],
+ "mw_banner": 0.8783120136155012,
+ "sectors": {
+  "Government": {
+   "n": 18,
+   "k": 14,
+   "p": 77.8,
+   "ci": [
+    54.8,
+    91.0
+   ],
+   "med": 2.0,
+   "OR": 0.74,
+   "p_fisher": 0.5356508498143311,
+   "p_bonf": 1
+  },
+  "Finance": {
+   "n": 25,
+   "k": 18,
+   "p": 72.0,
+   "ci": [
+    52.4,
+    85.7
+   ],
+   "med": 4,
+   "OR": 0.5,
+   "p_fisher": 0.16658200146397423,
+   "p_bonf": 1
+  },
+  "News & media": {
+   "n": 42,
+   "k": 40,
+   "p": 95.2,
+   "ci": [
+    84.2,
+    98.7
+   ],
+   "med": 5.0,
+   "OR": 5.52,
+   "p_fisher": 0.011183186430491886,
+   "p_bonf": 0.0782823050134432
+  },
+  "E-commerce & classifieds": {
+   "n": 31,
+   "k": 28,
+   "p": 90.3,
+   "ci": [
+    75.1,
+    96.7
+   ],
+   "med": 4,
+   "OR": 2.26,
+   "p_fisher": 0.30398214566445925,
+   "p_bonf": 1
+  },
+  "Telecom, IT & hosting": {
+   "n": 30,
+   "k": 25,
+   "p": 83.3,
+   "ci": [
+    66.4,
+    92.7
+   ],
+   "med": 4.0,
+   "OR": 1.11,
+   "p_fisher": 1.0,
+   "p_bonf": 1
+  },
+  "Education": {
+   "n": 17,
+   "k": 12,
+   "p": 70.6,
+   "ci": [
+    46.9,
+    86.7
+   ],
+   "med": 2,
+   "OR": 0.48,
+   "p_fisher": 0.19449454864321689,
+   "p_bonf": 1
+  },
+  "Other services": {
+   "n": 27,
+   "k": 19,
+   "p": 70.4,
+   "ci": [
+    51.5,
+    84.1
+   ],
+   "med": 3,
+   "OR": 0.45,
+   "p_fisher": 0.10379032631308925,
+   "p_bonf": 0.7265322841916247
+  }
+ },
+ "chi2": [
+  12.42,
+  6,
+  0.05326576099084194,
+  0.256,
+  3.0,
+  0.050597470126493675
+ ],
+ "run2": {
+  "attempted": 260,
+  "outcomes": {
+   "OK": 190,
+   "FAIL bot-block": 7,
+   "FAIL http-404": 2,
+   "FAIL Error": 20,
+   "FAIL TimeoutError": 19,
+   "FAIL http-503": 2,
+   "FAIL http-500": 1,
+   "DUP marwin.kz": 1,
+   "FAIL incomplete-load": 2,
+   "FAIL http-498": 1,
+   "DUP telecom.kz": 2,
+   "EXCL gambling": 4,
+   "DUP goszakup.gov.kz": 1,
+   "FAIL http-403": 1,
+   "EXCL parked": 3,
+   "FAIL http-508": 1,
+   "DUP homecredit.kz": 1,
+   "DUP egov.kz": 1,
+   "EXCL redirect-non-kz": 1
+  },
+  "n": 190,
+  "any_third": [
+   178,
+   [
+    89.3,
+    96.4
+   ]
+  ],
+  "broad": [
+   156,
+   [
+    76.0,
+    86.9
+   ]
+  ],
+  "cons": [
+   154,
+   [
+    74.9,
+    86.0
+   ]
+  ],
+  "p_H1": 6.969530040047797e-19
+ },
+ "run1_outcomes": {
+  "OK": 190,
+  "FAIL bot-block": 7,
+  "FAIL http-404": 2,
+  "FAIL Error": 17,
+  "FAIL TimeoutError": 22,
+  "FAIL http-503": 2,
+  "FAIL http-500": 1,
+  "DUP marwin.kz": 1,
+  "FAIL incomplete-load": 2,
+  "FAIL http-498": 1,
+  "DUP telecom.kz": 2,
+  "EXCL gambling": 4,
+  "DUP goszakup.gov.kz": 1,
+  "FAIL http-403": 1,
+  "EXCL parked": 3,
+  "FAIL http-508": 1,
+  "DUP homecredit.kz": 1,
+  "DUP egov.kz": 1,
+  "EXCL redirect-non-kz": 1
+ },
+ "attempted": 260,
+ "agreement": {
+  "n_both": 190,
+  "table": [
+   [
+    154,
+    2
+   ],
+   [
+    0,
+    34
+   ]
+  ],
+  "percent": 98.9,
+  "kappa": 0.965,
+  "jaccard_domains_median": 1.0
+ },
+ "union": [
+  156,
+  190,
+  [
+   76.0,
+   86.9
+  ]
+ ],
+ "inter": [
+  154,
+  190,
+  [
+   74.9,
+   86.0
+  ]
+ ],
+ "mode_counts": {
+  "headless": 164,
+  "headed": 26
+ }
+}
